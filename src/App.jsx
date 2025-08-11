@@ -1,7 +1,18 @@
-// src/App.jsx
 
 import './App.css';
-// Later on, we'll import button components here
+import Button1 from './components/example-1-normal-css/Button';
+
+
+
+function App() {
+  return (
+    <div className="App">
+      <Button1 buttonText="Example 1" />
+    </div>
+  );
+}
+
+
 
 const App = () => {
   return (
@@ -14,5 +25,7 @@ const App = () => {
     </div>
   );
 };
+
+
 
 export default App;
